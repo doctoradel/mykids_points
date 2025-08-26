@@ -1,0 +1,9 @@
+{
+  "name": "mykids-skill",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "ask-sdk-core": "^2.12.0",
+    "ask-sdk-model": "^1.71.0"
+  }
+}

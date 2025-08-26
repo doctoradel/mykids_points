@@ -1,0 +1,37 @@
+{
+  "manifest": {
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "summary": "Gamified family points system for kids (starter).",
+          "examplePhrases": [
+            "Alexa, open my kids"
+          ],
+          "name": "My Kids",
+          "description": "A starter Echo Show dashboard skill for a family points system."
+        }
+      },
+      "isAvailableWorldwide": true,
+      "testingInstructions": "Open the skill and you should see an APL dashboard on Echo Show.",
+      "category": "EDUCATION_AND_REFERENCE"
+    },
+    "apis": {
+      "custom": {
+        "interfaces": [
+          {
+            "type": "ALEXA_PRESENTATION_APL"
+          }
+        ]
+      }
+    },
+    "manifestVersion": "1.0",
+    "permissions": [],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}
